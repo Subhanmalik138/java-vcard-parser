@@ -1,0 +1,51 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lovelace;Ada;;Dr.;
+FN:Dr. Ada Lovelace
+NICKNAME:Ada
+EMAIL;TYPE=work:ada@analytical.example
+EMAIL;TYPE=home:ada@lovelace.example
+TEL;TYPE=voice,work:+44 20 7946 0000
+TEL;TYPE=cell:+44 7700 900123
+ADR;TYPE=work:;;12 Engine House;LONDON;;EC1A 1BB;United Kingdom
+ORG:Analytical Engines Ltd
+TITLE:Chief Mathematician
+BDAY:18151210
+URL:https://analytical.example/ada
+CATEGORIES:mathematics,computing
+NOTE:First computer programmer. Wrote notes on the Analytical Engine.
+UID:ada-lovelace-1
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:Hopper;Grace Brewster;;Rear Admiral;
+FN:Rear Admiral Grace Brewster Hopper
+EMAIL;TYPE=work:grace@navy.example
+TEL;TYPE=voice:+1 555 0100
+ORG:US Navy
+TITLE:Rear Admiral
+BDAY:1906-12-09
+CATEGORIES:computing,navy
+UID:grace-hopper-1
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Byron;Ada;;
+FN:Ada Byron
+EMAIL;TYPE=work:ADA@analytical.example
+ORG:Analytical Engines Ltd
+NOTE:Same mailbox as Dr. Lovelace — a duplicate for the dedupe command.
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Turing;Alan Mathison;;
+FN:Alan Turing
+EMAIL;TYPE=work:alan@bletchley.example
+TEL;TYPE=voice:+44 20 7946 0952
+ORG:Government Code and Cypher School
+TITLE:Codebreaker
+BDAY:19120623
+URL:https://bletchley.example/turing
+CATEGORIES:mathematics,computing,cryptography
+UID:alan-turing-1
+END:VCARD
